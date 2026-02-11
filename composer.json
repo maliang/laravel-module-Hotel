@@ -1,0 +1,19 @@
+{
+    "name": "modules/hotel",
+    "description": "酒店预订模块",
+    "type": "laravel-module",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Hotel\\": "app/",
+            "Modules\\Hotel\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Hotel\\Providers\\HotelServiceProvider"
+            ]
+        }
+    }
+}

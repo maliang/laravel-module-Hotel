@@ -1,0 +1,25 @@
+{
+    "name": "Hotel",
+    "alias": "hotel",
+    "description": "酒店预订模块",
+    "keywords": ["hotel", "booking", "room"],
+    "version": "1.0.0",
+    "type": "business",
+    "priority": 0,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member", "Commerce", "Payment", "Review"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Hotel\\Providers\\HotelServiceProvider",
+        "Modules\\Hotel\\Providers\\RouteServiceProvider"
+    ],
+    "aliases": {},
+    "files": []
+}
